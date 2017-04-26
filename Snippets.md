@@ -1,5 +1,6 @@
 ## Snippets List
 
+
 * [WP Template: Plugin Class Singleton with license](../blob/master/snippets/plugin/plugin-class-singleton-with-license.sublime-snippet)
 
 	Trigger: `wp-plugin-class-singleton-license`
@@ -32,7 +33,7 @@
 
 	Trigger: `wp-plugin-trait-singleton`
 
-* [WP Template: Post Type - Function - Updated Messages](../blob/master/snippets/post-type/message.sublime-snippet)
+* [WP Template: Post Type - Function - Updated Messages](../blob/master/snippets/post-type/post-type-message.sublime-snippet)
 
 	Trigger: `wp-post-type-messages`
 
@@ -228,9 +229,9 @@
 
 	Trigger: `wp-secure-file`
 
-* [WP Template: Register New Widget](../blob/master/snippets/unclassified/widget.sublime-snippet)
+* [WP Template: Register Theme Widget](../blob/master/snippets/unclassified/theme-widget.sublime-snippet)
 
-	Trigger: `wp-widget`
+	Trigger: `wp-theme-widget`
 
 * [WP Template: Author Parameters for WP_Query](../blob/master/snippets/wp-query/wp-query-args-author.sublime-snippet)
 
