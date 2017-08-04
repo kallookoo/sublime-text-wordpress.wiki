@@ -49,6 +49,10 @@
 
 	Trigger: `wp-post-type-args-capability_type`
 
+* [WP Template: Delete with user Arguments for Register Post Type](../blob/master/snippets/post-type/register-post-type-args-delete-with-user.sublime-snippet)
+
+	Trigger: `wp-post-type-args-delete-with-user`
+
 * [WP Template: Description Arguments for Register Post Type](../blob/master/snippets/post-type/register-post-type-args-description.sublime-snippet)
 
 	Trigger: `wp-post-type-args-description`
