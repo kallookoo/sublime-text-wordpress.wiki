@@ -1,44 +1,44 @@
 ## Completions List
 
-### Functions Completions: **2466**
+### Functions Completions: **2502**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.8.1   | **2466**    |
+| Core | WordPress | 4.9     | **2502**    |
 
-### Actions Completions: **621**
-
-| Type | Package   | Version | Completions |
-| ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.8.1   | **621**     |
-
-### Filters Completions: **1347**
+### Actions Completions: **622**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.8.1   | **1347**    |
+| Core | WordPress | 4.9     | **622**     |
 
-### Classes Completions: **351**
-
-| Type | Package   | Version | Completions |
-| ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.8.1   | **351**     |
-
-### Methods Completions: **3268**
+### Filters Completions: **1365**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.8.1   | **3268**    |
+| Core | WordPress | 4.9     | **1365**    |
 
-### Constants Completions: **513**
-
-| Type | Package   | Version | Completions |
-| ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.8.1   | **513**     |
-
-### Capabilities Completions: **56**
+### Classes Completions: **344**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.8.1   | **56**      |
+| Core | WordPress | 4.9     | **344**     |
+
+### Methods Completions: **3237**
+
+| Type | Package   | Version | Completions |
+| ---- | --------- | ------- | ----------- |
+| Core | WordPress | 4.9     | **3237**    |
+
+### Constants Completions: **496**
+
+| Type | Package   | Version | Completions |
+| ---- | --------- | ------- | ----------- |
+| Core | WordPress | 4.9     | **496**     |
+
+### Capabilities Completions: **64**
+
+| Type | Package   | Version | Completions |
+| ---- | --------- | ------- | ----------- |
+| Core | WordPress | 4.9     | **64**      |
 
