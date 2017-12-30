@@ -113,6 +113,10 @@
 
 	Trigger: `wp-query-args-order-orderby`
 
+* [WP Template: Password Parameters for WP_Query](../blob/master/snippets/wp-query/wp-query-args-password.sublime-snippet)
+
+	Trigger: `wp-query-args-password`
+
 * [WP Template: Date Parameters for WP_Query](../blob/master/snippets/wp-query/wp-query-args-date.sublime-snippet)
 
 	Trigger: `wp-query-args-date`
@@ -185,6 +189,10 @@
 
 	Trigger: `wp-taxonomy-args-show_in_nav_menus`
 
+* [WP Template: Capabilities Arguments for Register Taxonomy](../blob/master/snippets/taxonomy/register-taxonomy-args-capabilities.sublime-snippet)
+
+	Trigger: `wp-taxonomy-args-capabilities`
+
 * [WP Template: Public Arguments for Register Taxonomy](../blob/master/snippets/taxonomy/register-taxonomy-args-public.sublime-snippet)
 
 	Trigger: `wp-taxonomy-args-public`
@@ -253,6 +261,10 @@
 
 	Trigger: `wp-post-type-args-show_in_nav_menus`
 
+* [WP Template: Map Meta Cap Arguments for Register Post Type](../blob/master/snippets/post-type/register-post-type-args-map_meta_cap.sublime-snippet)
+
+	Trigger: `wp-post-type-args-map_meta_cap`
+
 * [WP Template: Post Type - Function - Updated Messages](../blob/master/snippets/post-type/post-type-message.sublime-snippet)
 
 	Trigger: `wp-post-type-messages`
@@ -296,10 +308,6 @@
 * [WP Template: Capability Type Arguments for Register Post Type](../blob/master/snippets/post-type/register-post-type-args-capability_type.sublime-snippet)
 
 	Trigger: `wp-post-type-args-capability_type`
-
-* [WP Template: Supports Arguments for Register Post Type](../blob/master/snippets/post-type/register-post-type-args-supports.sublime-snippet)
-
-	Trigger: `wp-post-type-args-supports`
 
 * [WP Template: Supports Arguments for Register Post Type](../blob/master/snippets/post-type/register-post-type-args-supports.sublime-snippet)
 
