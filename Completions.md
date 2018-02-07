@@ -1,44 +1,44 @@
 ## Completions List
 
-### Functions Completions: **2502**
+### Functions Completions: **2505**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.2   | **2502**    |
+| Core | WordPress | 4.9.4   | **2505**    |
 
 ### Actions Completions: **625**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.2   | **625**     |
+| Core | WordPress | 4.9.4   | **625**     |
 
-### Filters Completions: **1375**
+### Filters Completions: **1376**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.2   | **1375**    |
+| Core | WordPress | 4.9.4   | **1376**    |
 
 ### Classes Completions: **354**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.2   | **354**     |
+| Core | WordPress | 4.9.4   | **354**     |
 
-### Methods Completions: **3310**
+### Methods Completions: **3313**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.2   | **3310**    |
+| Core | WordPress | 4.9.4   | **3313**    |
 
 ### Constants Completions: **514**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.2   | **514**     |
+| Core | WordPress | 4.9.4   | **514**     |
 
 ### Capabilities Completions: **64**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.2   | **64**      |
+| Core | WordPress | 4.9.4   | **64**      |
 
