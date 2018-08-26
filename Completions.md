@@ -1,22 +1,22 @@
 ## Completions List
 
-### Functions Completions: **2560**
+### Functions Completions: **2556**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.8   | **2560**    |
+| Core | WordPress | 4.9.8   | **2556**    |
 
-### Actions Completions: **631**
-
-| Type | Package   | Version | Completions |
-| ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.8   | **631**     |
-
-### Filters Completions: **1403**
+### Actions Completions: **627**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 4.9.8   | **1403**    |
+| Core | WordPress | 4.9.8   | **627**     |
+
+### Filters Completions: **1400**
+
+| Type | Package   | Version | Completions |
+| ---- | --------- | ------- | ----------- |
+| Core | WordPress | 4.9.8   | **1400**    |
 
 ### Classes Completions: **359**
 
