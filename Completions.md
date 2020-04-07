@@ -30,11 +30,11 @@
 | ---- | --------- | ------- | ----------- |
 | Core | WordPress | 5.4     | **3486**    |
 
-### Constants Completions: **509**
+### Constants Completions: **508**
 
 | Type | Package   | Version | Completions |
 | ---- | --------- | ------- | ----------- |
-| Core | WordPress | 5.4     | **509**     |
+| Core | WordPress | 5.4     | **508**     |
 
 ### Capabilities Completions: **64**
 
